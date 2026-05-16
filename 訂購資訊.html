@@ -1,0 +1,139 @@
+﻿<!DOCTYPE html>
+<HTML>
+<HEAD>
+    <TITLE>訂單結帳</TITLE>
+    <style type="text/css">
+        body {
+            background-color: rgb(0, 187, 255);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            font-family: "標楷體", sans-serif;
+            font-size: 20px;
+        }
+        form {
+            background-color: greenyellow;
+            padding: 20px;
+            border: 5px solid orange;
+            border-radius: 20px;
+            box-shadow: 0 0 10px red(0, 0, 0, 0.2);
+            width: 400px;
+        }
+
+        .Data-Content {
+            width: 100%;
+            line-height: 40px;
+        }
+        .Data-Title {
+            float: left;
+            width: 25%;
+            margin-right: 20px;
+        }
+        .Data-Items input [type="text"]{
+            float: left;
+            width: 25px;
+            width: 150px;
+        }
+
+        .clear {
+            clear: both;
+        }
+        .AlignRight {
+            text-align: left;
+        }
+        .AlignRight label {
+            display: block;
+        }
+        .btn-group {
+            text-align: center;  /* 讓裡面的按鈕置中 */
+        }
+
+    .btn-submit {
+            Background-Color: red;
+        }
+    .btn-submit:hover {
+            background-color: darkred;
+            cursor: pointer;
+        }
+    .btn-submit:active {
+            background-color: orange;
+        }
+    textarea {
+            vertical-align: top;
+        }
+    </style>
+</HEAD>
+<BODY>
+    <FORM>
+        <B>訂單結帳</B>
+            <fieldset>
+            <legend>購買人資訊</legend>
+            <div class="Data-Content">
+                <div class="Data-Title">
+                    <div class="AlignRight">
+                        <label for="name">姓名:</label>
+                        <label for="phone">電話:</label>
+                        <label for="email">Email:</label>
+                    </div>
+                </div>
+                <div class="Data-Items">
+                    <iNPUT name="name" type="text"><BR>
+                    <input name="phone" type="text"><BR>
+                    <input name="email" type="text"><BR>
+                </div>
+            </fieldset>
+            <div class="clear"></div>
+            </div>
+            <fieldset>
+                <legend>寄送資訊</legend>
+            
+            縣市:
+                <SELECT NAME="Astro">
+                    <OPTION VALUE=Taipei>台北市
+                    <OPTION VALUE=NewTaipei>新北市
+                    <OPTION VALUE=Taoyuan>桃園市
+                    <OPTION VALUE=Taichung>台中市
+                    <OPTION VALUE=Tainan>台南市            
+                </SELECT> <br>
+
+            地址: <TEXTAREA rows="3" cols="40"></TEXTAREA><br><br>
+            </fieldset>
+            <fieldset>
+                <legend>付款資訊</legend>
+                <input type="radio" id="credit" name="payment" value="credit">
+                <label for="credit">信用卡</label>
+                <input type="radio" id="cash" name="payment" value="cash">
+                <label for="cash">ATM</label>
+                <input type="radio" id="mobile" name="payment" value="mobile">
+                <label for="mobile">貨到付款</label><BR><BR>
+            </fieldset>
+            <fieldset>
+                <legend>配送方式</legend>
+                <input type="radio" id="home" name="delivery" value="home">
+                <label for="home">宅配</label>
+                <input type="radio" id="store" name="delivery" value="store">
+                <label for="store">超商取貨</label><BR><BR>
+            </fieldset>
+            <fieldset>
+                <legend>加購服務</legend>
+                <input type="checkbox" id="gift" name="gift" value="gift">
+                <label for="gift">加購保固(+500元)</label><BR>
+                <input type="checkbox" id="express" name="express" value="express">
+                <label for="express">加購包裝(+100元)</label><BR>
+                <input type="checkbox" id="insurance" name="insurance" value="insurance">
+                <label for="insurance">加購發票(免費)</label>
+            </fieldset>
+        <HR>
+        備註:<BR>
+        <TEXTAREA name="extra" rows="3" cols="40"></TEXTAREA>
+        <HR>
+            <div class="btn-group">
+                <INPUT class="btn-submit" TYPE=SUBMIT VALUE ="輸入完畢" >
+                <INPUT class="btn-reset" TYPE=RESET VALUE="重新來過">
+            </div>
+    </FORM>
+</BODY>
+
+</HTML>
